@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spring Boot + Tailwind</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="/tailwind/config.js"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code&family=Inter:wght@400;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=menu" />
+</head>
+
+<body class="bg-light-primary-white font-sans">
+
+<div class="max-w-3xl mx-auto mt-24">
+    <h1 class="text-h1">Welcome to Tailwind with Spring Boot</h1>
+    <p class="text-secondary mt-4">
+        This is a Thymeleaf-rendered page styled with Tailwind and your custom color palette.
+    </p>
+
+    <div class="mt-6">
+        <code class="bg-gray-100 p-2 rounded block">`th:text=${message}`</code>
+    </div>
+</div>
+
+</body>
+</html>
